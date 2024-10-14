@@ -9,7 +9,7 @@ In Godot, classes are typically created using GDScript, which allows you to defi
 1. Open your Godot project.
 2. In the FileSystem panel, right-click on the folder where you want to create the script.
 3. Select **New Script**.
-4. Name your script (e.g., `MyClass.gd`) and click **Create**.
+4. Name your script (e.g., `my_class.gd`) and click **Create**.
 
 ## Step 2: Define Your Class
 
