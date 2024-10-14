@@ -20,26 +20,26 @@ Open the newly created script and create a base class that other classes will in
 class_name BaseClass # This makes it globally accessible
 extends Node  # or any other base class
 
-# Member variables
-var health: int
-var max_health: int
 
+func print_base_variable() -> void:
+    print("This is a message from the base class")
 
-# Constructor to initialize health
-func _init(initial_health: int, maximum_health: int) -> void:
-    health = initial_health
-    max_health = maximum_health
-
-
-func take_damage(damage: int) -> void:
-    health -= damage
-    if health <= 0:
-        health = 0
-        die()
-    else:
-        print("Entity took ", damage, " damage. Current health: ", health)
 ```
 
-## Step 2: Define Your Class
+## Step 3: Define Your Subclass
 
-Open the newly created script and create a base class that other classes will inherit from. Use the following template:
+Now, we'll create a subclass that inherits from the base class.
+
+```gdscript
+class_name SubClass # This makes it globally accessible if needed
+extends BaseClass # inherits from the base class
+
+
+func _ready():
+    print_base_variable()
+    print_subclass_message()
+
+
+# Adding new functionality
+func print_subclass_message() -> void:
+    print("This is a message from the subclass")
