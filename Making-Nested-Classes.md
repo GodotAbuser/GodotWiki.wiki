@@ -14,6 +14,32 @@ Nested classes (or inner classes) are classes defined within other classes. This
 
 Here’s a simple example demonstrating nested classes:
 
+---
+title: Numbered Code Blocks
+---
+
+<style>
+    pre {
+        counter-reset: line;
+    }
+    pre code {
+        display: block;
+    }
+    pre code:before {
+        counter-increment: line;
+        content: counter(line) ". ";
+        color: grey; /* You can change the color */
+    }
+</style>
+
+# Example of a Numbered Code Block
+
+<pre><code>
+def hello_world():
+    print("Hello, world!")
+</code></pre>
+
+
 ```gdscript
 extends Node
 
