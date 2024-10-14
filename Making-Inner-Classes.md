@@ -20,7 +20,6 @@ Open the newly created script and define your class. Use the following template:
 class_name OuterClass # This makes it globally accessible if needed
 extends Node  # or any other base class
 
-
 class InnerClass:
     var value: int = 0
 
@@ -29,7 +28,6 @@ class InnerClass:
 
     func print_value() -> void:
         print("Inner value: ", value)
-
 
 # Outer class uses the inner class
 var inner_instance: InnerClass
