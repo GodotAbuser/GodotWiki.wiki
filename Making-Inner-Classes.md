@@ -5,11 +5,20 @@ Inner classes in Godot can be used to encapsulate functionality within another c
 
 ## Step-by-Step Guide
 
-### Step 1: Define an Inner Class
-In Godot, inner classes can be defined inside a parent class. Here's an example:
+## Step 1: Create a New Script
+
+1. Open your Godot project.
+2. In the FileSystem panel, right-click on the folder where you want to create the script.
+3. Select **New Script**.
+4. Name your script (e.g., `outer_class.gd`) and click **Create**.
+
+## Step 2: Define Your Class
+
+Open the newly created script and define your class. Use the following template:
 
 ```gdscript
-extends Node
+class_name OuterClass # This makes it globally accessible if needed
+extends Node  # or any other base class
 
 class InnerClass:
     var value: int = 0
