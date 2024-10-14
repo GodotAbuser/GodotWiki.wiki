@@ -28,7 +28,7 @@ func print_base_variable() -> void:
 
 ## Step 3: Define Your Subclass
 
-Now, we'll create a subclass that inherits from the base class.
+Now, we'll create a subclass that inherits from the base class, add new functionality, and call a function from the base class.
 
 ```gdscript
 class_name SubClass # This makes it globally accessible if needed
