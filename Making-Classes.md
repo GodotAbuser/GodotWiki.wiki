@@ -4,6 +4,8 @@
 
 In Godot, classes are typically created using GDScript, which allows you to define reusable scripts. This guide will walk you through creating a simple class in Godot.
 
+## Step-by-Step Guide
+
 ## Step 1: Create a New Script
 
 1. Open your Godot project.
@@ -22,9 +24,11 @@ extends Node  # or any other base class
 # Member variables
 var my_variable: int = 0
 
+
 # Constructor
 func _init(value: int) -> void:
     my_variable = value
+
 
 # Method
 func my_method() -> void:
