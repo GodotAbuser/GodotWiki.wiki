@@ -30,3 +30,4 @@ func _init(value: int) -> void:
 # Method
 func my_method() -> void:
     print("My variable value is: ", my_variable)
+```gdscript
