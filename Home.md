@@ -9,3 +9,9 @@
 **Beginners Guide to making Nested Classes**
 
 ***
+
+# [Subclasses](https://github.com/GodotAbuser/GodotWiki/wiki/Making-Subclasses)
+
+**Beginners Guide to making Subclasses**
+
+***
