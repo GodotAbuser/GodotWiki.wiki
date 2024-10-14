@@ -16,7 +16,7 @@ In Godot, classes are typically created using GDScript, which allows you to defi
 Open the newly created script and define your class. Use the following template:
 
 ```gdscript
-class_name MyClass  # This makes it globally accessible
+class_name MyClass  # This makes it globally accessible if needed
 extends Node  # or any other base class
 
 # Member variables
